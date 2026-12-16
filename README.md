@@ -21,16 +21,16 @@ Touch: on-screen joystick + BOOST/HOP.
 | CV item | 3D object |
 |---|---|
 | Global Mobile Recharge (23 APIs) | tower with 23 orbiting satellites |
-| WASA Visitor Mgmt (WPF) | boom-barrier gate that lifts as you approach |
+| Visitor Management (WPF) | boom-barrier gate that lifts as you approach |
 | Transcom Ecommerce | stall + pushable parcels |
-| Telepay | phone with live signal rings |
-| Laxic / OnlyOffice | document stack + AI crystal |
+| Retailer App | phone with live signal rings |
+| OnlyOffice | document stack + AI crystal |
 | Attendance & Sales portal | working clock tower + animated sales bars |
 | ERP Sync service | conveyor moving Product / Order / Stock crates, Windows-service gear |
-| Enzan Bridge Assets | drivable suspension bridge (ASP.NET ↔ Kotlin) |
-| Enzan Inspection (WinForms) | scanner sweeping a model bridge + WinForms window |
+| Bridge Assets | drivable suspension bridge (ASP.NET ↔ Kotlin) |
+| Bridge Inspection (WinForms) | scanner sweeping a model bridge + WinForms window |
 | Meter Reading (46 engineers) | giant smart meter, 46 tiny engineers, Ocelot gateway arch |
-| FBSC OneTech (SSIS) | torii gate + two databases linked by a data pipe |
+| Enterprise Backend (SSIS) | torii gate + two databases linked by a data pipe |
 | Skills matrix | 15 knock-down towers, height = rating |
 | Best Performer 2023-24 | trophy podium with confetti |
 | Exploring K8s / Kong / MCP / RAG | "under construction" lab |

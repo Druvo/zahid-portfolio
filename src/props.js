@@ -130,7 +130,7 @@ const builders = {
     ph.add(box(3.1, 5.6, 0.5, 0x151a28, { metal: 0.6, rough: 0.3 }));
     const scr = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 5.2), new THREE.MeshBasicMaterial({ map: canvasTex(280, 520, (c, w, h) => {
       const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0f7a45'); gr.addColorStop(1, '#0a2f2a'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
-      c.fillStyle = '#fff'; c.textAlign = 'center'; c.font = '800 44px Inter, sans-serif'; c.fillText('Telepay', w / 2, 80); c.font = '600 22px Inter, sans-serif'; c.fillStyle = '#7cf29a'; c.fillText('Retailer recharge', w / 2, 112);
+      c.fillStyle = '#fff'; c.textAlign = 'center'; c.font = '800 44px Inter, sans-serif'; c.fillText('Retailer', w / 2, 80); c.font = '600 22px Inter, sans-serif'; c.fillStyle = '#7cf29a'; c.fillText('Retailer recharge', w / 2, 112);
       for (let r = 0; r < 4; r++) for (let k = 0; k < 3; k++) { c.fillStyle = 'rgba(255,255,255,.14)'; rr(c, 30 + k * 82, 160 + r * 82, 70, 70, 14); c.fill(); c.fillStyle = '#fff'; c.font = '700 30px Inter, sans-serif'; c.fillText(String(r * 3 + k + 1), 65 + k * 82, 205 + r * 82); }
     }) }));
     scr.position.z = 0.26; ph.add(scr);
@@ -151,7 +151,7 @@ const builders = {
     for (let i = 0; i < 7; i++) { const d = box(3.2, 0.14, 4.2, i % 2 ? 0xf3efe6 : 0xe4dfff); d.position.set(-2.4 + (Math.random() - 0.5) * 0.3, 0.1 + i * 0.16, 0); d.rotation.y = (i - 3) * 0.1; g.add(d); }
     colliderIn(g, -2.4, 0.6, 0, 3.4, 1.2, 4.2);
     const doc = new THREE.Mesh(new THREE.BoxGeometry(3.6, 4.8, 0.12), new THREE.MeshStandardMaterial({ map: canvasTex(360, 480, (c, w, h) => {
-      c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); c.fillStyle = '#4c6ef5'; c.fillRect(0, 0, w, 64); c.fillStyle = '#fff'; c.font = '800 34px Inter, sans-serif'; c.textAlign = 'left'; c.fillText('Laxic', 20, 44);
+      c.fillStyle = '#fff'; c.fillRect(0, 0, w, h); c.fillStyle = '#4c6ef5'; c.fillRect(0, 0, w, 64); c.fillStyle = '#fff'; c.font = '800 34px Inter, sans-serif'; c.textAlign = 'left'; c.fillText('OnlyOffice', 20, 44);
       c.fillStyle = '#c7ccdb'; for (let i = 0; i < 12; i++) c.fillRect(24, 100 + i * 30, 312 - (i % 3) * 50, 12);
       c.fillStyle = '#9d8cff'; c.fillRect(24, 100 + 3 * 30, 160, 12);
     }), emissive: 0x222233, emissiveIntensity: 0.4 }));
@@ -300,7 +300,7 @@ const builders = {
     for (const sx of [-3.2, 3.2]) { g.add(at(cyl(0.38, 0.5, 6.4, red, rm, 12), sx, 3.2, 0)); colliderIn(g, sx, 3, 0, 0.9, 6, 0.9); }
     g.add(at(box(8.6, 0.55, 0.7, 0x151a28), 0, 6.5, 0)); g.add(at(box(9.6, 0.5, 0.9, red, rm), 0, 6.95, 0));
     g.add(at(box(7.2, 0.4, 0.5, red, rm), 0, 5.2, 0));
-    const tab = sign('FBSC', { w: 1.4, h: 1.5, accent: '#ff5d5d', sub: 'JP' }); tab.position.set(0, 5.9, 0.4); g.add(tab);
+    const tab = sign('ETL', { w: 1.4, h: 1.5, accent: '#ff5d5d', sub: 'SSIS' }); tab.position.set(0, 5.9, 0.4); g.add(tab);
     const jp = sprite('ようこそ · Welcome', { scale: 0.9, color: '#ff9f9f', bg: 'rgba(10,14,24,.75)' }); jp.position.set(0, 8.4, 0); g.add(jp);
     // databases + SSIS pipe
     const db = (x, color, label) => { const d = new THREE.Group(); for (let i = 0; i < 3; i++) d.add(at(cyl(1.5, 1.5, 0.9, i % 2 ? 0x2a3350 : color, { emissive: i % 2 ? 0 : color, ei: 0.35, metal: 0.3 }, 24), 0, 0.6 + i * 1.0, 0)); d.position.set(x, 0, -5.4); g.add(d); colliderIn(g, x, 1.6, -5.4, 3, 3.2, 3); const s = sprite(label, { scale: 0.8, color: '#fff', bg: 'rgba(10,14,24,.75)' }); s.position.set(x, 4.2, -5.4); g.add(s); };

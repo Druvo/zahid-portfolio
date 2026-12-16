@@ -33,9 +33,9 @@ export const profile = {
 };
 
 export const jobs = [
-  ['Programmer', 'Tiger Park Limited', '02/2018 - 09/2020'],
-  ['Software Engineer', 'Ektai Limited', '10/2020 - 01/2021'],
-  ['Software Engineer', 'Transcom Electronics Limited', '05/2021 - 01/2023'],
+  ['Software Engineer', 'Tiger Park Limited', '02/2018 - 10/2020'],
+  ['Programmer', 'Ektai Limited', '10/2020 - 01/2021'],
+  ['Software Programmer', 'Transcom Electronics Limited', '05/2021 - 01/2023'],
   ['Software Engineer', 'BJIT Limited', '01/2023 - 07/2023'],
   ['Senior Software Engineer', 'BJIT Limited', '07/2023 - Current'],
 ];
@@ -75,15 +75,15 @@ export const education = [
 export const stations = [
   {
     id: 'recharge', build: 'recharge', angle: 28, color: '#ffb347',
-    title: 'Global Mobile Recharge Solution', org: 'Tiger Park Limited', role: 'Programmer', period: 'Feb 2018 - Mar 2019',
+    title: 'Global Mobile Recharge Solution', org: 'Tiger Park Limited', role: 'Software Engineer', period: 'Feb 2018 - Mar 2019',
     scope: ['ASP.NET MVC', 'MS SQL'],
     bullets: ['Developed a global mobile recharge platform integrating 23 third-party APIs.', 'Implemented multi-currency transaction handling for international recharge operations.'],
     outcome: 'Delivered a global recharge platform supporting multi-currency mobile top-ups.',
     hint: '23 satellites orbit the tower - one per third-party API.',
   },
   {
-    id: 'wasa', build: 'gate', angle: 52, color: '#4de3d0',
-    title: 'WASA Visitor Management System & Web Portal', org: 'Tiger Park Limited', role: 'Programmer', period: 'Apr 2019 - Jul 2019', team: '2 engineers',
+    id: 'visitor', build: 'gate', angle: 52, color: '#4de3d0',
+    title: 'Visitor Management System & Web Portal', org: 'Tiger Park Limited', role: 'Software Engineer', period: 'Apr 2019 - Jul 2019', team: '2 engineers',
     scope: ['WPF', 'MS SQL', 'Django', 'PostgreSQL', 'Django REST Framework'],
     bullets: ['Built the desktop visitor-management client in WPF, integrated with hardware-based check-in features.', 'Built the companion web portal in Django with a PostgreSQL backend.'],
     outcome: 'Delivered a combined desktop and web visitor management system integrating hardware and cloud-side components.',
@@ -91,31 +91,31 @@ export const stations = [
   },
   {
     id: 'ecom', build: 'shop', angle: 76, color: '#ff7ab6',
-    title: 'Transcom Digital Ecommerce', org: 'Tiger Park Limited', role: 'Developer', period: 'Aug 2019 - Feb 2020', team: '3 engineers',
+    title: 'Transcom Digital Ecommerce', org: 'Transcom Electronics Limited', role: 'Software Programmer', period: 'May 2021 - Jan 2023',
     scope: ['NopCommerce', 'ASP.NET', 'MS SQL'],
-    bullets: ['Contributed to backend API and database integration for an e-commerce platform.', 'Worked within a 3-engineer team on the platform backend systems.'],
+    bullets: ['Contributed to backend API and database integration for an e-commerce platform.', 'Deployed and supported the system and tuned SQL queries.'],
     outcome: 'Delivered backend API and database integration for a NopCommerce-based e-commerce platform.',
     hint: 'Parcels are physical - go ahead and knock them over.',
   },
   {
-    id: 'telepay', build: 'phone', angle: 100, color: '#7cf29a',
-    title: 'Telepay - Teletalk Retailer App', org: 'Tiger Park Limited', role: 'Developer', period: 'Jun 2020 - Aug 2020', team: '3 engineers',
+    id: 'retail', build: 'phone', angle: 100, color: '#7cf29a',
+    title: 'Mobile Operator Retailer App', org: 'Tiger Park Limited', role: 'Software Engineer', period: 'Jun 2020 - Aug 2020', team: '3 engineers',
     scope: ['Django', 'PostgreSQL'],
     bullets: ['Built retailer-facing features for a mobile operator recharge and retailer management app.', 'Worked with Django and PostgreSQL across a 3-engineer team.'],
-    outcome: 'Delivered retailer app features supporting Teletalk\'s retail recharge network.',
+    outcome: 'Delivered retailer app features supporting a mobile operator\'s retail recharge network.',
     hint: 'Retail recharge network, one top-up at a time.',
   },
   {
-    id: 'laxic', build: 'docs', angle: 124, color: '#9d8cff',
-    title: 'Laxic - Open-Source OnlyOffice Customization', org: 'Ektai Limited', role: 'Software Engineer', period: 'Oct 2020 - Jan 2021',
+    id: 'onlyoffice', build: 'docs', angle: 124, color: '#9d8cff',
+    title: 'Open-Source OnlyOffice Customization', org: 'Ektai Limited', role: 'Programmer', period: 'Oct 2020 - Jan 2021',
     scope: ['OnlyOffice customization', 'AI-assisted automation'],
-    bullets: ['Customized and extended the open-source OnlyOffice platform (Laxic) for client requirements.', 'Implemented AI-assisted automation features within the customized platform.'],
+    bullets: ['Customized and extended the open-source OnlyOffice platform for client requirements.', 'Implemented AI-assisted automation features within the customized platform.'],
     outcome: 'Delivered a customized OnlyOffice-based solution with integrated automation capabilities.',
     hint: 'The floating crystal is the automation layer.',
   },
   {
     id: 'attend', build: 'clock', angle: 148, color: '#ffd166',
-    title: 'Employee Attendance & Sales Tracking Portal', org: 'Transcom Electronics Limited', role: 'Software Engineer', period: 'Feb 2022 - May 2022', team: 'Independent full-stack delivery',
+    title: 'Employee Attendance & Sales Tracking Portal', org: 'Transcom Electronics Limited', role: 'Software Programmer', period: 'Feb 2022 - May 2022', team: 'Independent full-stack delivery',
     scope: ['ASP.NET MVC', 'MS SQL'],
     bullets: ['Independently developed the full system, including backend and frontend components.', 'Built attendance and sales reporting features using ASP.NET MVC and MS SQL.'],
     outcome: 'Delivered a system tracking employee attendance and sales reports for internal operations.',
@@ -123,7 +123,7 @@ export const stations = [
   },
   {
     id: 'erp', build: 'conveyor', angle: 172, color: '#4de3d0',
-    title: 'ERP Data Synchronization Service', org: 'Transcom Electronics Limited', role: 'Software Engineer', period: 'Oct 2022 - Dec 2022',
+    title: 'ERP Data Synchronization Service', org: 'Transcom Electronics Limited', role: 'Software Programmer', period: 'Oct 2022 - Dec 2022',
     scope: ['Windows Service', 'WCF', 'ASP.NET Core Web API'],
     bullets: ['Collaborated with a junior developer to design a background service synchronizing ERP data.', 'Automated updates for products, orders, and stock levels between systems.'],
     outcome: 'Delivered an automated ERP data synchronization service reducing manual reconciliation.',
@@ -131,7 +131,7 @@ export const stations = [
   },
   {
     id: 'bridge-assets', build: 'bridge', onRoad: true, angle: 196, color: '#ff9f43',
-    title: 'Enzan Bridge Assets Management System', org: 'BJIT Limited', role: 'Software Engineer', period: 'Feb 2023 - Apr 2023', team: '16 engineers',
+    title: 'Bridge Assets Management System', org: 'BJIT Limited', role: 'Software Engineer', period: 'Feb 2023 - Apr 2023', team: '16 engineers',
     scope: ['ASP.NET', 'C#', 'Kotlin'],
     bullets: ['Built backend services integrating web (ASP.NET) and mobile (Kotlin) components for bridge asset tracking.', 'Collaborated within a 16-engineer team to deliver cross-platform asset management features.'],
     outcome: 'Delivered an integrated web and mobile asset-management system for bridge infrastructure.',
@@ -139,7 +139,7 @@ export const stations = [
   },
   {
     id: 'bridge-inspect', build: 'inspect', angle: 220, color: '#4de3d0',
-    title: 'Enzan Bridge Inspection System', org: 'BJIT Limited', role: 'Senior Software Engineer', period: 'Oct 2023 - Dec 2023', team: '5 engineers',
+    title: 'Bridge Inspection System', org: 'BJIT Limited', role: 'Senior Software Engineer', period: 'Oct 2023 - Dec 2023', team: '5 engineers',
     scope: ['C#', '.NET', 'WinForms'],
     bullets: ['Developed a WinForms-based bridge inspection system for civil engineering asset management.', 'Implemented data capture and reporting workflows integrated with MS SQL Server.'],
     outcome: 'Delivered an inspection management tool supporting bridge maintenance operations.',
@@ -154,12 +154,12 @@ export const stations = [
     hint: '46 tiny engineers surround the meter. Pass the Ocelot gateway first.',
   },
   {
-    id: 'fbsc', build: 'torii', angle: 268, color: '#ff5d5d',
-    title: 'FBSC OneTech Labo - Enterprise Backend Platform', org: 'BJIT Limited', role: 'Senior Software Engineer', period: 'Mar 2025 - Present', team: '5 engineers',
+    id: 'backend', build: 'torii', angle: 268, color: '#ff5d5d',
+    title: 'Enterprise Backend Platform', org: 'BJIT Limited', role: 'Senior Software Engineer', period: 'Mar 2025 - Present', team: '5 engineers',
     scope: ['ASP.NET Core Web API', 'MS SQL Server', 'SSIS'],
-    bullets: ['Developing the ASP.NET Core web application backend for a Japanese enterprise client, communicating directly on requirement clarification and sync meetings.', 'Designed MS SQL Server schemas and SSIS packages for data integration and ETL workflows between enterprise systems.', 'Collaborating within a 5-engineer team through Agile sprints and code reviews.'],
+    bullets: ['Developing the ASP.NET Core web application backend for a Philippine enterprise client, communicating directly on requirement clarification and sync meetings.', 'Designed MS SQL Server schemas and SSIS packages for data integration and ETL workflows between enterprise systems.', 'Collaborating within a 5-engineer team through Agile sprints and code reviews.'],
     outcome: 'Delivering a reliable ASP.NET Core backend with automated SSIS-driven data pipelines for the client\'s enterprise operations.',
-    hint: 'Japanese client, SSIS pipelines between the databases.',
+    hint: 'SSIS pipelines between the databases.',
   },
 ];
 
